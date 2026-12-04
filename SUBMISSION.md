@@ -1,12 +1,12 @@
 Problem Number & Title: Problem 3 – Adversarial Market-Making Agent
 
-Candidate Name: [Candidate Full Name]
+Candidate Name: Suhani Agarwal
 
-Institution & Roll Identifier: [College Name | Roll Number]
+Institution & Roll Identifier: VIT Vellore | 23BCE2074
 
-GitHub Repository Link: [To be filled after upload]
+GitHub Repository Link: https://github.com/suhaanniii/Yubi-Engineering-Challenge
 
-Target Commit Hash: [To be filled after final Git commit]
+Target Commit Hash: 87767a2b7e7308d36575d9887b8ae25af9151d27
 
 ---
 
